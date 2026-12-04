@@ -15,6 +15,6 @@ while True:
         money = money - 200
         print(f"money: ",money)
     if win == 1:
-        print("you get the money yay poo")
+        print("you get the money yay")
         money = money + 1000
         print(f"money: ",money)
