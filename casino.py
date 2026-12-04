@@ -8,7 +8,7 @@ money = 5000
 
 while True:
     option = int(input("1 = Slot machine "))
-    if option == 1:
+    if option == 1 and money >=200:
         win = random.choice(pool)
         print(win)
         print("you did not win ):")
